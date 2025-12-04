@@ -1,0 +1,46 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Go build artifacts
+/bin/
+/build/
+/dist/
+*.log
+
+# Dependency directories (if using Go modules)
+vendor/
+
+# IDE/editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+
+# Docker
+*.pid
+
+# Database dumps
+*.sql
+
+# Swagger generated files (if any)
+swagger.yaml
+swagger.json
+
+# Coverage files
+coverage.out
+
+# Node modules (if any frontend)
+node_modules/
